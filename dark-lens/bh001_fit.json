@@ -1,0 +1,18 @@
+{
+  "rows": 3718,
+  "duplicates": 0,
+  "sha256": "a5068f24da1cf4edf4fadbcca2ab59d4559913c9d41761b4789ef8e60e7b96a2",
+  "hjd_peak_observed": 2455763.46826,
+  "brightest": 13.202,
+  "faintest": 16.445,
+  "median_error": 0.007,
+  "t0": 2455763.326658975,
+  "tE": 147.72374689197895,
+  "u0": 0.0042975585734207405,
+  "baseline": 16.39606465087839,
+  "source_fraction": 0.07816008395050353,
+  "chi2": 20659.470108096008,
+  "null_chi2": 74158847.12764737,
+  "reduced_chi2": 5.564091060623756,
+  "success": true
+}
