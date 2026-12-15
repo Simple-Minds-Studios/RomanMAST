@@ -1,0 +1,12 @@
+{
+  "event": "OGLE-2011-BLG-0462",
+  "source_url": "https://www.astrouw.edu.pl/ogle/ogle4/ews/2011/blg-0462/phot.dat",
+  "acquisition": "direct download",
+  "utc": "2026-12-15T08:12:09.616995+00:00",
+  "sha256": "a5068f24da1cf4edf4fadbcca2ab59d4559913c9d41761b4789ef8e60e7b96a2",
+  "rows": 3718,
+  "hjd_min": 2455260.85488,
+  "hjd_max": 2455874.50236,
+  "duplicate_rows": 0,
+  "fit_performed": false
+}
