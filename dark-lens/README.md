@@ -26,7 +26,10 @@ Recorded results:
 
 The result agrees numerically with the early OGLE archive estimate (147.724 days); this is not a precision claim. Elevated reduced chi2 indicates model inadequacy and/or uncertainty issues. The later published combined analysis reports 273.1 days; different data coverage and modeling prevent attributing the discrepancy solely to parallax.
 
-## Next steps
+## Latest research checkpoint — 2026-12-16
+See [the December 16 checkpoint](checkpoints/2026-12-16.md) for the reported joint-fit investigations and 400-dataset Monte Carlo recovery results. J03-D is prepared; independent benchmark recovery remains outstanding. The baseline below and above is retained as historical evidence.
+
+## Original baseline next steps (historical)
 Fit annual parallax with independently initialized parameters and compare residuals, uncertainty, degeneracies and model selection. Extend photometry and incorporate Hubble astrometry before inferring physical mass. Test controls and false positives before screening unknown events. No candidate search or new discovery has occurred.
 
 ## References
