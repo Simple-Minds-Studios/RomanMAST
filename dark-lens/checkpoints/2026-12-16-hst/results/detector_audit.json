@@ -1,0 +1,231 @@
+{
+  "experiment": "BH-001-J04-C6B",
+  "calibration": [
+    {
+      "file": "STDPSF_WFC3UV_F606W.fits",
+      "sha256": "131e6bd5ef1eef5305761fb27de6789a201825d8fb415175694085bb3351c28a",
+      "shape": [
+        56,
+        101,
+        101
+      ],
+      "finite": true,
+      "nxpsfs": 7,
+      "nypsfs": 8,
+      "grid_x": [
+        0,
+        682,
+        1365,
+        2048,
+        2731,
+        3413,
+        4096
+      ],
+      "grid_y": [
+        0,
+        682,
+        1365,
+        2048,
+        2049,
+        2731,
+        3413,
+        4096
+      ]
+    },
+    {
+      "file": "STDPSF_WFC3UV_F814W.fits",
+      "sha256": "33c328c7c3a04a754a43fa4059709930fef545394e23ccf6d536b25b8efaa16e",
+      "shape": [
+        56,
+        101,
+        101
+      ],
+      "finite": true,
+      "nxpsfs": 7,
+      "nypsfs": 8,
+      "grid_x": [
+        0,
+        682,
+        1365,
+        2048,
+        2731,
+        3413,
+        4096
+      ],
+      "grid_y": [
+        0,
+        682,
+        1365,
+        2048,
+        2049,
+        2731,
+        3413,
+        4096
+      ]
+    }
+  ],
+  "exposures": [
+    {
+      "file": "ibnc06f6q_flc.fits",
+      "filter": "F606W",
+      "aperture": "UVIS2-2K2C-SUB",
+      "subarray": true,
+      "science_extension": 1,
+      "ccdchip": 2,
+      "shape": [
+        2050,
+        2047
+      ],
+      "LTV1": 0.0,
+      "LTV2": -1.0,
+      "LTM1_1": 1.0,
+      "LTM1_2": null,
+      "LTM2_1": null,
+      "LTM2_2": 1.0
+    },
+    {
+      "file": "ibnc06f7q_flc.fits",
+      "filter": "F814W",
+      "aperture": "UVIS2-2K2C-SUB",
+      "subarray": true,
+      "science_extension": 1,
+      "ccdchip": 2,
+      "shape": [
+        2050,
+        2047
+      ],
+      "LTV1": 0.0,
+      "LTV2": -1.0,
+      "LTM1_1": 1.0,
+      "LTM1_2": null,
+      "LTM2_1": null,
+      "LTM2_2": 1.0
+    },
+    {
+      "file": "ibnc06fbq_flc.fits",
+      "filter": "F814W",
+      "aperture": "UVIS2-2K2C-SUB",
+      "subarray": true,
+      "science_extension": 1,
+      "ccdchip": 2,
+      "shape": [
+        2050,
+        2047
+      ],
+      "LTV1": 0.0,
+      "LTV2": -1.0,
+      "LTM1_1": 1.0,
+      "LTM1_2": null,
+      "LTM2_1": null,
+      "LTM2_2": 1.0
+    },
+    {
+      "file": "ibnc06fcq_flc.fits",
+      "filter": "F606W",
+      "aperture": "UVIS2-2K2C-SUB",
+      "subarray": true,
+      "science_extension": 1,
+      "ccdchip": 2,
+      "shape": [
+        2050,
+        2047
+      ],
+      "LTV1": 0.0,
+      "LTV2": -1.0,
+      "LTM1_1": 1.0,
+      "LTM1_2": null,
+      "LTM2_1": null,
+      "LTM2_2": 1.0
+    },
+    {
+      "file": "ibnc06fdq_flc.fits",
+      "filter": "F606W",
+      "aperture": "UVIS2-2K2C-SUB",
+      "subarray": true,
+      "science_extension": 1,
+      "ccdchip": 2,
+      "shape": [
+        2050,
+        2047
+      ],
+      "LTV1": 0.0,
+      "LTV2": -1.0,
+      "LTM1_1": 1.0,
+      "LTM1_2": null,
+      "LTM2_1": null,
+      "LTM2_2": 1.0
+    },
+    {
+      "file": "ibnc06feq_flc.fits",
+      "filter": "F814W",
+      "aperture": "UVIS2-2K2C-SUB",
+      "subarray": true,
+      "science_extension": 1,
+      "ccdchip": 2,
+      "shape": [
+        2050,
+        2047
+      ],
+      "LTV1": 0.0,
+      "LTV2": -1.0,
+      "LTM1_1": 1.0,
+      "LTM1_2": null,
+      "LTM2_1": null,
+      "LTM2_2": 1.0
+    },
+    {
+      "file": "ibnc06ffq_flc.fits",
+      "filter": "F814W",
+      "aperture": "UVIS2-2K2C-SUB",
+      "subarray": true,
+      "science_extension": 1,
+      "ccdchip": 2,
+      "shape": [
+        2050,
+        2047
+      ],
+      "LTV1": 0.0,
+      "LTV2": -1.0,
+      "LTM1_1": 1.0,
+      "LTM1_2": null,
+      "LTM2_1": null,
+      "LTM2_2": 1.0
+    },
+    {
+      "file": "ibnc06fgq_flc.fits",
+      "filter": "F606W",
+      "aperture": "UVIS2-2K2C-SUB",
+      "subarray": true,
+      "science_extension": 1,
+      "ccdchip": 2,
+      "shape": [
+        2050,
+        2047
+      ],
+      "LTV1": 0.0,
+      "LTV2": -1.0,
+      "LTM1_1": 1.0,
+      "LTM1_2": null,
+      "LTM2_1": null,
+      "LTM2_2": 1.0
+    },
+    {
+      "file": "ibnc06fkq_flc.fits",
+      "filter": "F814W",
+      "aperture": "UVIS2-2K2C-SUB",
+      "subarray": true,
+      "science_extension": 1,
+      "ccdchip": 2,
+      "shape": [
+        2050,
+        2047
+      ],
+      "LTV1": 0.0,
+      "LTV2": -1.0,
+      "LTM1_1": 1.0,
+      "LTM1_2": null,
+      "LTM2_1": null,
+      "LTM2_2": 1.0
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "experiment": "BH-001-J04-C4",
+  "target_ra_deg": 267.9175333333333,
+  "target_dec_deg": -29.890694444444446,
+  "results": [
+    {
+      "file": "ibnc06f6q_flc.fits",
+      "target_locations": [
+        {
+          "science_extension": 1,
+          "x_pixel_zero_based": 767.0303836980704,
+          "y_pixel_zero_based": 805.7397878204309,
+          "detector_shape": [
+            2050,
+            2047
+          ],
+          "preview": "ibnc06f6q_flc_SCI1.png"
+        }
+      ],
+      "checksum_verified": true,
+      "FILTER": "F606W",
+      "DATE-OBS": "2011-08-08",
+      "EXPTIME": 75.0,
+      "CAL_VER": "3.8.0 (Aug-24-2026)",
+      "PCTECORR": "COMPLETE",
+      "DARKCORR": "COMPLETE",
+      "FLATCORR": "COMPLETE",
+      "status": "projected_on_detector"
+    },
+    {
+      "file": "ibnc06f7q_flc.fits",
+      "target_locations": [
+        {
+          "science_extension": 1,
+          "x_pixel_zero_based": 767.0742861069383,
+          "y_pixel_zero_based": 806.157689654246,
+          "detector_shape": [
+            2050,
+            2047
+          ],
+          "preview": "ibnc06f7q_flc_SCI1.png"
+        }
+      ],
+      "checksum_verified": true,
+      "FILTER": "F814W",
+      "DATE-OBS": "2011-08-08",
+      "EXPTIME": 75.0,
+      "CAL_VER": "3.8.0 (Aug-24-2026)",
+      "PCTECORR": "COMPLETE",
+      "DARKCORR": "COMPLETE",
+      "FLATCORR": "COMPLETE",
+      "status": "projected_on_detector"
+    },
+    {
+      "file": "ibnc06fbq_flc.fits",
+      "target_locations": [
+        {
+          "science_extension": 1,
+          "x_pixel_zero_based": 1118.2044191401098,
+          "y_pixel_zero_based": 984.574698423555,
+          "detector_shape": [
+            2050,
+            2047
+          ],
+          "preview": "ibnc06fbq_flc_SCI1.png"
+        }
+      ],
+      "checksum_verified": true,
+      "FILTER": "F814W",
+      "DATE-OBS": "2011-08-08",
+      "EXPTIME": 75.0,
+      "CAL_VER": "3.8.0 (Aug-24-2026)",
+      "PCTECORR": "COMPLETE",
+      "DARKCORR": "COMPLETE",
+      "FLATCORR": "COMPLETE",
+      "status": "projected_on_detector"
+    },
+    {
+      "file": "ibnc06fcq_flc.fits",
+      "target_locations": [
+        {
+          "science_extension": 1,
+          "x_pixel_zero_based": 1118.1503127979365,
+          "y_pixel_zero_based": 984.1609849599952,
+          "detector_shape": [
+            2050,
+            2047
+          ],
+          "preview": "ibnc06fcq_flc_SCI1.png"
+        }
+      ],
+      "checksum_verified": true,
+      "FILTER": "F606W",
+      "DATE-OBS": "2011-08-08",
+      "EXPTIME": 75.0,
+      "CAL_VER": "3.8.0 (Aug-24-2026)",
+      "PCTECORR": "COMPLETE",
+      "DARKCORR": "COMPLETE",
+      "FLATCORR": "COMPLETE",
+      "status": "projected_on_detector"
+    },
+    {
+      "file": "ibnc06fdq_flc.fits",
+      "target_locations": [
+        {
+          "science_extension": 1,
+          "x_pixel_zero_based": 415.35473654074354,
+          "y_pixel_zero_based": 1030.621394121282,
+          "detector_shape": [
+            2050,
+            2047
+          ],
+          "preview": "ibnc06fdq_flc_SCI1.png"
+        }
+      ],
+      "checksum_verified": true,
+      "FILTER": "F606W",
+      "DATE-OBS": "2011-08-08",
+      "EXPTIME": 75.0,
+      "CAL_VER": "3.8.0 (Aug-24-2026)",
+      "PCTECORR": "COMPLETE",
+      "DARKCORR": "COMPLETE",
+      "FLATCORR": "COMPLETE",
+      "status": "projected_on_detector"
+    },
+    {
+      "file": "ibnc06feq_flc.fits",
+      "target_locations": [
+        {
+          "science_extension": 1,
+          "x_pixel_zero_based": 415.3783665327415,
+          "y_pixel_zero_based": 1031.0285624265766,
+          "detector_shape": [
+            2050,
+            2047
+          ],
+          "preview": "ibnc06feq_flc_SCI1.png"
+        }
+      ],
+      "checksum_verified": true,
+      "FILTER": "F814W",
+      "DATE-OBS": "2011-08-08",
+      "EXPTIME": 75.0,
+      "CAL_VER": "3.8.0 (Aug-24-2026)",
+      "PCTECORR": "COMPLETE",
+      "DARKCORR": "COMPLETE",
+      "FLATCORR": "COMPLETE",
+      "status": "projected_on_detector"
+    },
+    {
+      "file": "ibnc06ffq_flc.fits",
+      "target_locations": [
+        {
+          "science_extension": 1,
+          "x_pixel_zero_based": 767.3329034830455,
+          "y_pixel_zero_based": 403.63147686163063,
+          "detector_shape": [
+            2050,
+            2047
+          ],
+          "preview": "ibnc06ffq_flc_SCI1.png"
+        }
+      ],
+      "checksum_verified": true,
+      "FILTER": "F814W",
+      "DATE-OBS": "2011-08-08",
+      "EXPTIME": 60.0,
+      "CAL_VER": "3.8.0 (Aug-24-2026)",
+      "PCTECORR": "COMPLETE",
+      "DARKCORR": "COMPLETE",
+      "FLATCORR": "COMPLETE",
+      "status": "projected_on_detector"
+    },
+    {
+      "file": "ibnc06fgq_flc.fits",
+      "target_locations": [
+        {
+          "science_extension": 1,
+          "x_pixel_zero_based": 767.2367731918604,
+          "y_pixel_zero_based": 403.2120556653061,
+          "detector_shape": [
+            2050,
+            2047
+          ],
+          "preview": "ibnc06fgq_flc_SCI1.png"
+        }
+      ],
+      "checksum_verified": true,
+      "FILTER": "F606W",
+      "DATE-OBS": "2011-08-08",
+      "EXPTIME": 60.0,
+      "CAL_VER": "3.8.0 (Aug-24-2026)",
+      "PCTECORR": "COMPLETE",
+      "DARKCORR": "COMPLETE",
+      "FLATCORR": "COMPLETE",
+      "status": "projected_on_detector"
+    },
+    {
+      "file": "ibnc06fkq_flc.fits",
+      "target_locations": [
+        {
+          "science_extension": 1,
+          "x_pixel_zero_based": 767.2391541344554,
+          "y_pixel_zero_based": 403.5897629188023,
+          "detector_shape": [
+            2050,
+            2047
+          ],
+          "preview": "ibnc06fkq_flc_SCI1.png"
+        }
+      ],
+      "checksum_verified": true,
+      "FILTER": "F814W",
+      "DATE-OBS": "2011-08-08",
+      "EXPTIME": 120.0,
+      "CAL_VER": "3.8.0 (Aug-24-2026)",
+      "PCTECORR": "COMPLETE",
+      "DARKCORR": "COMPLETE",
+      "FLATCORR": "COMPLETE",
+      "status": "projected_on_detector"
+    }
+  ],
+  "limitations": [
+    "WCS-based preliminary localization",
+    "No measured stellar centroid",
+    "No PSF fitting or neighbor subtraction",
+    "No precision astrometric inference"
+  ]
+}

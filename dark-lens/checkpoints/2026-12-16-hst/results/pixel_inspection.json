@@ -1,0 +1,552 @@
+{
+  "experiment": "BH-001-J04-C5A",
+  "results": [
+    {
+      "file": "ibnc06f6q_flc.fits",
+      "filter": "F606W",
+      "science_extension": 1,
+      "units": "ELECTRONS",
+      "background_median": 12.998754024505615,
+      "background_std": 8.0087526491767,
+      "cutout_pixels": 3600,
+      "valid_pixels": 3552,
+      "flagged_pixels": 48,
+      "saturation_flagged_pixels": 0,
+      "target_flagged_pixels": 0,
+      "target_saturation_flagged_pixels": 0,
+      "target_valid_pixels": 49,
+      "target_peak_pixel_snr": 78.93085148451563,
+      "candidate_stellar_peaks": [
+        {
+          "x": 766.8569686800105,
+          "y": 805.7557073236295,
+          "distance_from_wcs_px": 0.17414419045955656,
+          "peak": 6759.456812381744,
+          "flux_estimate": 27240.505028247833
+        },
+        {
+          "x": 772.3685599718482,
+          "y": 807.9074576099208,
+          "distance_from_wcs_px": 5.761503123855014,
+          "peak": 82.43998956680298,
+          "flux_estimate": 555.2665619850159
+        },
+        {
+          "x": 771.1729752966467,
+          "y": 814.2878965011175,
+          "distance_from_wcs_px": 9.499011904899584,
+          "peak": 9340.544214725494,
+          "flux_estimate": 38521.09377336502
+        },
+        {
+          "x": 775.1525897541321,
+          "y": 798.4298758333942,
+          "distance_from_wcs_px": 10.927261526812114,
+          "peak": 105.33400964736938,
+          "flux_estimate": 474.5310015678406
+        },
+        {
+          "x": 765.3016181667487,
+          "y": 790.1996420708714,
+          "distance_from_wcs_px": 15.636008447805331,
+          "peak": 423.7391610145569,
+          "flux_estimate": 1768.585705280304
+        },
+        {
+          "x": 756.7501318597386,
+          "y": 790.626443688654,
+          "distance_from_wcs_px": 18.278313617646425,
+          "peak": 259.4879403114319,
+          "flux_estimate": 1071.929075717926
+        }
+      ]
+    },
+    {
+      "file": "ibnc06f7q_flc.fits",
+      "filter": "F814W",
+      "science_extension": 1,
+      "units": "ELECTRONS",
+      "background_median": 16.653115272521973,
+      "background_std": 14.091808224094729,
+      "cutout_pixels": 3600,
+      "valid_pixels": 3554,
+      "flagged_pixels": 46,
+      "saturation_flagged_pixels": 0,
+      "target_flagged_pixels": 0,
+      "target_saturation_flagged_pixels": 0,
+      "target_valid_pixels": 49,
+      "target_peak_pixel_snr": 106.2290723843973,
+      "candidate_stellar_peaks": [
+        {
+          "x": 766.9076068187262,
+          "y": 806.1916347878986,
+          "distance_from_wcs_px": 0.17010072668151377,
+          "peak": 12596.209189414978,
+          "flux_estimate": 54155.988017082214
+        },
+        {
+          "x": 772.935968229944,
+          "y": 808.2398842559647,
+          "distance_from_wcs_px": 6.220518601418321,
+          "peak": 156.92964839935303,
+          "flux_estimate": 1183.0427770614624
+        },
+        {
+          "x": 771.2293268893619,
+          "y": 814.6636668176008,
+          "distance_from_wcs_px": 9.466573371981825,
+          "peak": 18634.905478477478,
+          "flux_estimate": 85652.67173290253
+        },
+        {
+          "x": 775.2239881060989,
+          "y": 798.8577530846264,
+          "distance_from_wcs_px": 10.941056466154977,
+          "peak": 208.12959957122803,
+          "flux_estimate": 985.1460790634155
+        },
+        {
+          "x": 765.3736906700168,
+          "y": 790.607374726424,
+          "distance_from_wcs_px": 15.643027814158039,
+          "peak": 731.8238744735718,
+          "flux_estimate": 3382.413130760193
+        },
+        {
+          "x": 756.7722017613995,
+          "y": 791.1659930909666,
+          "distance_from_wcs_px": 18.19021461412812,
+          "peak": 532.5821142196655,
+          "flux_estimate": 2279.7099866867065
+        },
+        {
+          "x": 778.1422718880458,
+          "y": 791.0191683505161,
+          "distance_from_wcs_px": 18.75300339983659,
+          "peak": 122.06862545013428,
+          "flux_estimate": 598.1469812393188
+        }
+      ]
+    },
+    {
+      "file": "ibnc06fbq_flc.fits",
+      "filter": "F814W",
+      "science_extension": 1,
+      "units": "ELECTRONS",
+      "background_median": 19.053836822509766,
+      "background_std": 14.673395219627377,
+      "cutout_pixels": 3600,
+      "valid_pixels": 3572,
+      "flagged_pixels": 28,
+      "saturation_flagged_pixels": 0,
+      "target_flagged_pixels": 0,
+      "target_saturation_flagged_pixels": 0,
+      "target_valid_pixels": 49,
+      "target_peak_pixel_snr": 98.1567898236967,
+      "candidate_stellar_peaks": [
+        {
+          "x": 1117.9867160830818,
+          "y": 984.5134328085093,
+          "distance_from_wcs_px": 0.22615944956225117,
+          "peak": 10501.91979598999,
+          "flux_estimate": 50002.848094940186
+        },
+        {
+          "x": 1122.3473509723106,
+          "y": 993.0983020312109,
+          "distance_from_wcs_px": 9.477114678355777,
+          "peak": 17899.55749130249,
+          "flux_estimate": 81278.34614181519
+        },
+        {
+          "x": 1126.2922891456724,
+          "y": 977.4931542446539,
+          "distance_from_wcs_px": 10.749972520179144,
+          "peak": 171.86950302124023,
+          "flux_estimate": 849.1853485107422
+        },
+        {
+          "x": 1116.4833094761075,
+          "y": 969.0544622209757,
+          "distance_from_wcs_px": 15.615375444073585,
+          "peak": 666.739559173584,
+          "flux_estimate": 3169.1453285217285
+        },
+        {
+          "x": 1107.879972644369,
+          "y": 969.3928022131921,
+          "distance_from_wcs_px": 18.359852068729925,
+          "peak": 436.27090072631836,
+          "flux_estimate": 2134.0023345947266
+        },
+        {
+          "x": 1129.2872188038227,
+          "y": 969.420336739197,
+          "distance_from_wcs_px": 18.774533987461133,
+          "peak": 96.73660659790039,
+          "flux_estimate": 576.4475631713867
+        }
+      ]
+    },
+    {
+      "file": "ibnc06fcq_flc.fits",
+      "filter": "F606W",
+      "science_extension": 1,
+      "units": "ELECTRONS",
+      "background_median": 13.666589736938477,
+      "background_std": 8.186279744085278,
+      "cutout_pixels": 3600,
+      "valid_pixels": 3568,
+      "flagged_pixels": 32,
+      "saturation_flagged_pixels": 0,
+      "target_flagged_pixels": 0,
+      "target_saturation_flagged_pixels": 0,
+      "target_valid_pixels": 49,
+      "target_peak_pixel_snr": 76.78205721527738,
+      "candidate_stellar_peaks": [
+        {
+          "x": 1117.970954274802,
+          "y": 984.1702307462776,
+          "distance_from_wcs_px": 0.17959667141964103,
+          "peak": 6396.7088985443115,
+          "flux_estimate": 25669.029767990112
+        },
+        {
+          "x": 1122.270895868568,
+          "y": 992.659036396749,
+          "distance_from_wcs_px": 9.444367795871175,
+          "peak": 8077.1278438568115,
+          "flux_estimate": 34921.665632247925
+        },
+        {
+          "x": 1126.155576891246,
+          "y": 976.9740442544436,
+          "distance_from_wcs_px": 10.758083932966171,
+          "peak": 104.61214256286621,
+          "flux_estimate": 467.49940299987793
+        },
+        {
+          "x": 1116.4610946995,
+          "y": 968.5369672293344,
+          "distance_from_wcs_px": 15.715068814105978,
+          "peak": 316.9887752532959,
+          "flux_estimate": 1610.9432544708252
+        },
+        {
+          "x": 1107.8054855667647,
+          "y": 969.184942458468,
+          "distance_from_wcs_px": 18.2015740926532,
+          "peak": 263.8114070892334,
+          "flux_estimate": 938.1762752532959
+        }
+      ]
+    },
+    {
+      "file": "ibnc06fdq_flc.fits",
+      "filter": "F606W",
+      "science_extension": 1,
+      "units": "ELECTRONS",
+      "background_median": 13.336851596832275,
+      "background_std": 7.97439569927667,
+      "cutout_pixels": 3600,
+      "valid_pixels": 3567,
+      "flagged_pixels": 33,
+      "saturation_flagged_pixels": 0,
+      "target_flagged_pixels": 0,
+      "target_saturation_flagged_pixels": 0,
+      "target_valid_pixels": 52,
+      "target_peak_pixel_snr": 75.68106105509183,
+      "candidate_stellar_peaks": [
+        {
+          "x": 415.1776059638322,
+          "y": 1030.596098065479,
+          "distance_from_wcs_px": 0.17892772763362066,
+          "peak": 6125.956117153168,
+          "flux_estimate": 26329.87404203415
+        },
+        {
+          "x": 421.2254577651956,
+          "y": 1032.9519886185274,
+          "distance_from_wcs_px": 6.316410246795397,
+          "peak": 80.50203084945679,
+          "flux_estimate": 539.0569319725037
+        },
+        {
+          "x": 419.5832931989135,
+          "y": 1039.158516328507,
+          "distance_from_wcs_px": 9.526969454787093,
+          "peak": 7994.735414028168,
+          "flux_estimate": 36969.02766752243
+        },
+        {
+          "x": 423.46881342795615,
+          "y": 1023.4102533129043,
+          "distance_from_wcs_px": 10.855357916248035,
+          "peak": 92.75142812728882,
+          "flux_estimate": 459.8702998161316
+        },
+        {
+          "x": 413.59917049302356,
+          "y": 1015.0296330665374,
+          "distance_from_wcs_px": 15.69028441221381,
+          "peak": 424.47970724105835,
+          "flux_estimate": 1671.5143160820007
+        },
+        {
+          "x": 405.0340796155864,
+          "y": 1015.5308978400035,
+          "distance_from_wcs_px": 18.282205484625642,
+          "peak": 223.3122420310974,
+          "flux_estimate": 1004.9732089042664
+        }
+      ]
+    },
+    {
+      "file": "ibnc06feq_flc.fits",
+      "filter": "F814W",
+      "science_extension": 1,
+      "units": "ELECTRONS",
+      "background_median": 17.49199104309082,
+      "background_std": 14.88368683148483,
+      "cutout_pixels": 3600,
+      "valid_pixels": 3535,
+      "flagged_pixels": 65,
+      "saturation_flagged_pixels": 0,
+      "target_flagged_pixels": 0,
+      "target_saturation_flagged_pixels": 0,
+      "target_valid_pixels": 50,
+      "target_peak_pixel_snr": 105.65973994766897,
+      "candidate_stellar_peaks": [
+        {
+          "x": 415.2191706483317,
+          "y": 1031.0610755455937,
+          "distance_from_wcs_px": 0.16248209907932842,
+          "peak": 12427.52558708191,
+          "flux_estimate": 54357.20177268982
+        },
+        {
+          "x": 419.4057005034422,
+          "y": 1039.471741588657,
+          "distance_from_wcs_px": 9.354501230666955,
+          "peak": 15444.21211051941,
+          "flux_estimate": 83556.75218772888
+        },
+        {
+          "x": 423.50933678924287,
+          "y": 1023.6558211746496,
+          "distance_from_wcs_px": 10.97588223697648,
+          "peak": 163.54643058776855,
+          "flux_estimate": 978.4168682098389
+        },
+        {
+          "x": 413.60069902613947,
+          "y": 1015.4883371506907,
+          "distance_from_wcs_px": 15.64156972267534,
+          "peak": 680.1859264373779,
+          "flux_estimate": 3234.212610244751
+        },
+        {
+          "x": 405.0625136825217,
+          "y": 1015.9638092080006,
+          "distance_from_wcs_px": 18.258247713402966,
+          "peak": 553.1701793670654,
+          "flux_estimate": 2266.782304763794
+        },
+        {
+          "x": 426.77585010847565,
+          "y": 1015.8002813376951,
+          "distance_from_wcs_px": 19.02112448781925,
+          "peak": 124.0689525604248,
+          "flux_estimate": 524.5200729370117
+        }
+      ]
+    },
+    {
+      "file": "ibnc06ffq_flc.fits",
+      "filter": "F814W",
+      "science_extension": 1,
+      "units": "ELECTRONS",
+      "background_median": 13.52462387084961,
+      "background_std": 12.070644912461262,
+      "cutout_pixels": 3600,
+      "valid_pixels": 3542,
+      "flagged_pixels": 58,
+      "saturation_flagged_pixels": 0,
+      "target_flagged_pixels": 3,
+      "target_saturation_flagged_pixels": 0,
+      "target_valid_pixels": 48,
+      "target_peak_pixel_snr": 93.73670993163503,
+      "candidate_stellar_peaks": [
+        {
+          "x": 767.1643776637467,
+          "y": 403.6517444014736,
+          "distance_from_wcs_px": 0.1697401689100594,
+          "peak": 9450.10525894165,
+          "flux_estimate": 43019.41853713989
+        },
+        {
+          "x": 771.5567186473214,
+          "y": 412.1789016607748,
+          "distance_from_wcs_px": 9.534101176251063,
+          "peak": 13760.82791519165,
+          "flux_estimate": 68414.26881790161
+        },
+        {
+          "x": 775.3837291773478,
+          "y": 396.6048126591773,
+          "distance_from_wcs_px": 10.685962950248257,
+          "peak": 141.31459426879883,
+          "flux_estimate": 808.1557769775391
+        },
+        {
+          "x": 765.449673378937,
+          "y": 388.14275944133914,
+          "distance_from_wcs_px": 15.602785743278723,
+          "peak": 547.8815650939941,
+          "flux_estimate": 2663.183116912842
+        },
+        {
+          "x": 757.0697082927165,
+          "y": 388.5462146137772,
+          "distance_from_wcs_px": 18.24550116059582,
+          "peak": 395.5842628479004,
+          "flux_estimate": 1823.2824440002441
+        },
+        {
+          "x": 778.5561136570142,
+          "y": 388.6830918049871,
+          "distance_from_wcs_px": 18.692636582642866,
+          "peak": 105.4510612487793,
+          "flux_estimate": 488.707236289978
+        }
+      ]
+    },
+    {
+      "file": "ibnc06fgq_flc.fits",
+      "filter": "F606W",
+      "science_extension": 1,
+      "units": "ELECTRONS",
+      "background_median": 10.311704635620117,
+      "background_std": 6.823953916614505,
+      "cutout_pixels": 3600,
+      "valid_pixels": 3527,
+      "flagged_pixels": 73,
+      "saturation_flagged_pixels": 0,
+      "target_flagged_pixels": 3,
+      "target_saturation_flagged_pixels": 0,
+      "target_valid_pixels": 49,
+      "target_peak_pixel_snr": 70.38831232099773,
+      "candidate_stellar_peaks": [
+        {
+          "x": 767.0746949252095,
+          "y": 403.2537638930135,
+          "distance_from_wcs_px": 0.1673587188617162,
+          "peak": 5254.25616645813,
+          "flux_estimate": 21742.080255508423
+        },
+        {
+          "x": 773.0712551835323,
+          "y": 405.4993332041556,
+          "distance_from_wcs_px": 6.266802905060127,
+          "peak": 59.38784217834473,
+          "flux_estimate": 432.4843273162842
+        },
+        {
+          "x": 771.4234788081654,
+          "y": 411.70804769533083,
+          "distance_from_wcs_px": 9.471556603422927,
+          "peak": 6768.28155708313,
+          "flux_estimate": 29937.370233535767
+        },
+        {
+          "x": 775.4635835288065,
+          "y": 396.050441591958,
+          "distance_from_wcs_px": 10.907296844574267,
+          "peak": 95.18642616271973,
+          "flux_estimate": 394.36117935180664
+        },
+        {
+          "x": 765.4148844799978,
+          "y": 387.6565199472066,
+          "distance_from_wcs_px": 15.6618635530859,
+          "peak": 318.20364570617676,
+          "flux_estimate": 1421.6052722930908
+        },
+        {
+          "x": 757.0977766456099,
+          "y": 388.18986862602776,
+          "distance_from_wcs_px": 18.12361317199032,
+          "peak": 238.61828804016113,
+          "flux_estimate": 862.4503345489502
+        }
+      ]
+    },
+    {
+      "file": "ibnc06fkq_flc.fits",
+      "filter": "F814W",
+      "science_extension": 1,
+      "units": "ELECTRONS",
+      "background_median": 25.728593826293945,
+      "background_std": 21.878044993795648,
+      "cutout_pixels": 3600,
+      "valid_pixels": 3522,
+      "flagged_pixels": 78,
+      "saturation_flagged_pixels": 0,
+      "target_flagged_pixels": 3,
+      "target_saturation_flagged_pixels": 0,
+      "target_valid_pixels": 47,
+      "target_peak_pixel_snr": 128.05281300677427,
+      "candidate_stellar_peaks": [
+        {
+          "x": 767.0700121119937,
+          "y": 403.58656879799116,
+          "distance_from_wcs_px": 0.169172179066686,
+          "peak": 18828.697187423706,
+          "flux_estimate": 86625.4220790863
+        },
+        {
+          "x": 771.4291459146339,
+          "y": 412.1261343262904,
+          "distance_from_wcs_px": 9.509241185528099,
+          "peak": 29461.738203048706,
+          "flux_estimate": 138275.7414150238
+        },
+        {
+          "x": 775.4478544942559,
+          "y": 396.36782964604504,
+          "distance_from_wcs_px": 10.933392968019962,
+          "peak": 275.19239616394043,
+          "flux_estimate": 1420.526948928833
+        },
+        {
+          "x": 765.5745368532098,
+          "y": 388.0666447317052,
+          "distance_from_wcs_px": 15.612115453826444,
+          "peak": 1087.370527267456,
+          "flux_estimate": 5331.299619674683
+        },
+        {
+          "x": 756.92175541195,
+          "y": 388.47645470682835,
+          "distance_from_wcs_px": 18.29920220963948,
+          "peak": 714.3964672088623,
+          "flux_estimate": 3779.1573848724365
+        },
+        {
+          "x": 778.3830445974678,
+          "y": 388.49269598125875,
+          "distance_from_wcs_px": 18.764533694400466,
+          "peak": 177.37663078308105,
+          "flux_estimate": 908.5704154968262
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Preliminary source detection",
+    "Conservative DQ masking",
+    "Approximate background estimate",
+    "No calibrated PSF fitting",
+    "No precision astrometric inference"
+  ]
+}

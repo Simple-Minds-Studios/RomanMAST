@@ -1,0 +1,1727 @@
+{
+  "experiment": "BH-001-J04-C5-C",
+  "versions": {
+    "python": "3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 21.0.0 (clang-2100.3.34.2)]",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "astropy": "8.0.3",
+    "matplotlib": "3.11.2"
+  },
+  "input_hashes": {
+    "BH-001-J04-C5B/catalog_results.json": "16d54e502e25eb25d8a460c39e8fda9dd538a3f9a496609f777f6b5f1e91465f",
+    "BH-001-J04-C4/localization_results.json": "70e678b90d12f1d4530cea8c2d65b5e221269a73d4b59ebc9e857c2db77db53b",
+    "BH-001-J04-C2/acquisition_manifest.json": "a16693c1ef6a6c2f81a24907cb8727b2aba627977d52e7dec08b257be4e72b48"
+  },
+  "expected_exposures": 9,
+  "processed": 9,
+  "failures": [],
+  "per_filter_summary": {
+    "F606W": {
+      "n": 4,
+      "single_to_double_gaussian_px": {
+        "median": 0.007016318362833285,
+        "max": 0.018488617182241936
+      },
+      "double_gaussian_to_moffat_px": {
+        "median": 0.024255196907197837,
+        "max": 0.032232040344680524
+      },
+      "single_to_double_moffat_px": {
+        "median": 0.017309650900085766,
+        "max": 0.021297234628156046
+      }
+    },
+    "F814W": {
+      "n": 5,
+      "single_to_double_gaussian_px": {
+        "median": 0.004645556357823281,
+        "max": 0.008168417140174007
+      },
+      "double_gaussian_to_moffat_px": {
+        "median": 0.026512496946006124,
+        "max": 0.040132485879240475
+      },
+      "single_to_double_moffat_px": {
+        "median": 0.026082007492945675,
+        "max": 0.03558298019462174
+      }
+    }
+  },
+  "results": [
+    {
+      "file": "ibnc06f6q_flc.fits",
+      "filter": "F606W",
+      "science_extension": 1,
+      "sha256": "c728a1e7f85083ae92eac0ae49ccd78baa15d1386f0c896ffa278c12cfbfd99c",
+      "checksum_verified": true,
+      "target_catalog_xy": [
+        766.8569686800105,
+        805.7557073236295
+      ],
+      "neighbor_catalog_xy": [
+        771.1729752966467,
+        814.2878965011175
+      ],
+      "excluded_catalog_sources": [
+        "R01",
+        "R03",
+        "R04",
+        "R05"
+      ],
+      "models": {
+        "single_gaussian": {
+          "target_x": 766.8396163205043,
+          "target_y": 805.731296614549,
+          "target_amplitude": 5122.7512566158475,
+          "fwhm_px": 2.3013600079060184,
+          "background": 56.95103506240057,
+          "parameters": [
+            56.95103506240057,
+            0.9772976125127946,
+            5122.7512566158475,
+            766.8396163205043,
+            805.731296614549
+          ],
+          "width_parameter_px": 0.9772976125127946,
+          "beta": null,
+          "n_pixels": 64,
+          "n_parameters": 5,
+          "chi2": 2995.2360796048433,
+          "reduced_chi2": 50.76671321364141,
+          "aic_proxy": 3005.2360796048433,
+          "core_n": 43,
+          "core_chi2": 2731.448122679237,
+          "core_weighted_rms": 7.970072105359739,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            2995.2360796048433,
+            2995.236079734457,
+            2995.2360796759376
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ]
+        },
+        "double_gaussian": {
+          "target_x": 766.839230624829,
+          "target_y": 805.7304193517123,
+          "target_amplitude": 5008.619078705005,
+          "fwhm_px": 2.3424670855118914,
+          "background": 44.722731503861866,
+          "parameters": [
+            44.722731503861866,
+            0.9947541810911944,
+            5008.619078705005,
+            766.839230624829,
+            805.7304193517123,
+            6944.478519483148,
+            771.1685733373095,
+            814.2484177222024
+          ],
+          "width_parameter_px": 0.9947541810911944,
+          "beta": null,
+          "n_pixels": 232,
+          "n_parameters": 8,
+          "chi2": 8552.906050054205,
+          "reduced_chi2": 38.182616294884845,
+          "aic_proxy": 8568.906050054205,
+          "core_n": 43,
+          "core_chi2": 2936.6873854575224,
+          "core_weighted_rms": 8.264082252480087,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            8552.906050054205,
+            8552.906050836693,
+            8552.906051819089
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 771.1685733373095,
+          "neighbor_y": 814.2484177222024,
+          "neighbor_amplitude": 6944.478519483148
+        },
+        "double_moffat": {
+          "target_x": 766.8523524248475,
+          "target_y": 805.7461346264106,
+          "target_amplitude": 9117.061126876724,
+          "fwhm_px": 1.4693145281829942,
+          "background": 11.480744099472455,
+          "parameters": [
+            11.480744099472455,
+            1.1021960978929344,
+            1.885563610893216,
+            9117.061126876724,
+            766.8523524248475,
+            805.7461346264106,
+            12620.078530051487,
+            771.1760261308239,
+            814.2584498994397
+          ],
+          "width_parameter_px": 1.1021960978929344,
+          "beta": 1.885563610893216,
+          "n_pixels": 232,
+          "n_parameters": 9,
+          "chi2": 2864.787494439288,
+          "reduced_chi2": 12.84658069255286,
+          "aic_proxy": 2882.787494439288,
+          "core_n": 43,
+          "core_chi2": 811.136673775942,
+          "core_weighted_rms": 4.343229625081397,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            2864.787494439288,
+            2864.787494458213,
+            2864.7874944534237
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 771.1760261308239,
+          "neighbor_y": 814.2584498994397,
+          "neighbor_amplitude": 12620.078530051487
+        }
+      },
+      "single_to_double_gaussian": {
+        "dx_px": -0.0003856956752770202,
+        "dy_px": -0.0008772628367523794,
+        "radial_px": 0.0009583064429889995,
+        "approximate_mas": 0.038332257719559976
+      },
+      "double_gaussian_to_double_moffat": {
+        "dx_px": 0.01312180001843899,
+        "dy_px": 0.0157152746983229,
+        "radial_px": 0.02047318965299871,
+        "approximate_mas": 0.8189275861199484
+      },
+      "single_gaussian_to_double_moffat": {
+        "dx_px": 0.01273610434316197,
+        "dy_px": 0.014838011861570521,
+        "radial_px": 0.019554409984553784,
+        "approximate_mas": 0.7821763993821513
+      },
+      "joint_delta_aic_proxy_moffat_minus_gaussian": -5686.118555614918
+    },
+    {
+      "file": "ibnc06f7q_flc.fits",
+      "filter": "F814W",
+      "science_extension": 1,
+      "sha256": "c5c7b968fcd86b25a3169bec5409bfe31c559886f99e28e6da1f75ca03064a32",
+      "checksum_verified": true,
+      "target_catalog_xy": [
+        766.9076068187262,
+        806.1916347878986
+      ],
+      "neighbor_catalog_xy": [
+        771.2293268893619,
+        814.6636668176008
+      ],
+      "excluded_catalog_sources": [
+        "R01",
+        "R03",
+        "R04",
+        "R05",
+        "R06"
+      ],
+      "models": {
+        "single_gaussian": {
+          "target_x": 766.9082404636881,
+          "target_y": 806.1789066185727,
+          "target_amplitude": 12475.71545815999,
+          "fwhm_px": 2.002797619532789,
+          "background": 218.18564424182438,
+          "parameters": [
+            218.18564424182438,
+            0.8505098399170735,
+            12475.71545815999,
+            766.9082404636881,
+            806.1789066185727
+          ],
+          "width_parameter_px": 0.8505098399170735,
+          "beta": null,
+          "n_pixels": 67,
+          "n_parameters": 5,
+          "chi2": 7340.675763968584,
+          "reduced_chi2": 118.39799619304168,
+          "aic_proxy": 7350.675763968584,
+          "core_n": 46,
+          "core_chi2": 5750.687808568806,
+          "core_weighted_rms": 11.181008557379402,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            7340.675763968584,
+            7340.675764344626,
+            7340.675764005251
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ]
+        },
+        "double_gaussian": {
+          "target_x": 766.9049150013788,
+          "target_y": 806.1719447691843,
+          "target_amplitude": 11265.221317042082,
+          "fwhm_px": 2.1672940058725287,
+          "background": 85.64147558932586,
+          "parameters": [
+            85.64147558932586,
+            0.9203650234105443,
+            11265.221317042082,
+            766.9049150013788,
+            806.1719447691843,
+            17952.32872624757,
+            771.1870033571234,
+            814.6944065719628
+          ],
+          "width_parameter_px": 0.9203650234105443,
+          "beta": null,
+          "n_pixels": 233,
+          "n_parameters": 8,
+          "chi2": 31638.552987433337,
+          "reduced_chi2": 140.61579105525928,
+          "aic_proxy": 31654.552987433337,
+          "core_n": 46,
+          "core_chi2": 9814.131817812668,
+          "core_weighted_rms": 14.606529077490645,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            31638.552987433337,
+            31638.552988936674,
+            31638.55298871902
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 771.1870033571234,
+          "neighbor_y": 814.6944065719628,
+          "neighbor_amplitude": 17952.32872624757
+        },
+        "double_moffat": {
+          "target_x": 766.8876973556606,
+          "target_y": 806.1731259533815,
+          "target_amplitude": 19089.429898151437,
+          "fwhm_px": 1.3511957676942932,
+          "background": -34.296837972490714,
+          "parameters": [
+            -34.296837972490714,
+            0.8719726348315024,
+            1.474175014889707,
+            19089.429898151437,
+            766.8876973556606,
+            806.1731259533815,
+            29496.952783067707,
+            771.2008213577797,
+            814.6742915241782
+          ],
+          "width_parameter_px": 0.8719726348315024,
+          "beta": 1.474175014889707,
+          "n_pixels": 233,
+          "n_parameters": 9,
+          "chi2": 10829.167063488665,
+          "reduced_chi2": 48.34449581914583,
+          "aic_proxy": 10847.167063488665,
+          "core_n": 46,
+          "core_chi2": 3496.3335609682617,
+          "core_weighted_rms": 8.7182137691959,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            10829.167063488665,
+            10829.16706349565,
+            10829.167063730572
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 771.2008213577797,
+          "neighbor_y": 814.6742915241782,
+          "neighbor_amplitude": 29496.952783067707
+        }
+      },
+      "single_to_double_gaussian": {
+        "dx_px": -0.0033254623093625924,
+        "dy_px": -0.006961849388403607,
+        "radial_px": 0.007715312467930697,
+        "approximate_mas": 0.3086124987172279
+      },
+      "double_gaussian_to_double_moffat": {
+        "dx_px": -0.017217645718119456,
+        "dy_px": 0.0011811841972075854,
+        "radial_px": 0.017258114618416757,
+        "approximate_mas": 0.6903245847366702
+      },
+      "single_gaussian_to_double_moffat": {
+        "dx_px": -0.02054310802748205,
+        "dy_px": -0.005780665191196022,
+        "radial_px": 0.02134093197312392,
+        "approximate_mas": 0.8536372789249568
+      },
+      "joint_delta_aic_proxy_moffat_minus_gaussian": -20807.385923944672
+    },
+    {
+      "file": "ibnc06fbq_flc.fits",
+      "filter": "F814W",
+      "science_extension": 1,
+      "sha256": "81e07b0a3991d8dc6045e9acc27aff9c6b4c6a137094a767611ffb1580875d73",
+      "checksum_verified": true,
+      "target_catalog_xy": [
+        1117.9867160830818,
+        984.5134328085093
+      ],
+      "neighbor_catalog_xy": [
+        1122.3473509723106,
+        993.0983020312109
+      ],
+      "excluded_catalog_sources": [
+        "R03",
+        "R04",
+        "R05",
+        "R06"
+      ],
+      "models": {
+        "single_gaussian": {
+          "target_x": 1118.0015304274225,
+          "target_y": 984.5892613385552,
+          "target_amplitude": 11322.135373287738,
+          "fwhm_px": 2.0131521263346204,
+          "background": 266.91317618154744,
+          "parameters": [
+            266.91317618154744,
+            0.8549069940960866,
+            11322.135373287738,
+            1118.0015304274225,
+            984.5892613385552
+          ],
+          "width_parameter_px": 0.8549069940960866,
+          "beta": null,
+          "n_pixels": 78,
+          "n_parameters": 5,
+          "chi2": 7806.286611692505,
+          "reduced_chi2": 106.93543303688364,
+          "aic_proxy": 7816.286611692505,
+          "core_n": 48,
+          "core_chi2": 5929.794472917705,
+          "core_weighted_rms": 11.114737282205649,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            7806.286611727819,
+            7806.286611692505,
+            7806.286611760001
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ]
+        },
+        "double_gaussian": {
+          "target_x": 1118.0029062839928,
+          "target_y": 984.5936984786895,
+          "target_amplitude": 9385.818254915039,
+          "fwhm_px": 2.299452484596224,
+          "background": 105.1203074810372,
+          "parameters": [
+            105.1203074810372,
+            0.9764875619470118,
+            9385.818254915039,
+            1118.0029062839928,
+            984.5936984786895,
+            15156.301411289087,
+            1122.3057417815805,
+            993.0727771961248
+          ],
+          "width_parameter_px": 0.9764875619470118,
+          "beta": null,
+          "n_pixels": 279,
+          "n_parameters": 8,
+          "chi2": 40990.60191138729,
+          "reduced_chi2": 151.25683362135533,
+          "aic_proxy": 41006.60191138729,
+          "core_n": 48,
+          "core_chi2": 10858.880202435543,
+          "core_weighted_rms": 15.040833450446614,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            40990.60191138729,
+            40990.60191696873,
+            40990.60191640091
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 1122.3057417815805,
+          "neighbor_y": 993.0727771961248,
+          "neighbor_amplitude": 15156.301411289087
+        },
+        "double_moffat": {
+          "target_x": 1117.9985391399848,
+          "target_y": 984.5538043127493,
+          "target_amplitude": 18735.03358432603,
+          "fwhm_px": 1.2746748225667144,
+          "background": -61.689510549005185,
+          "parameters": [
+            -61.689510549005185,
+            0.7490918747482099,
+            1.2728115776590432,
+            18735.03358432603,
+            1117.9985391399848,
+            984.5538043127493,
+            28973.391864248948,
+            1122.338316577493,
+            993.0834611763364
+          ],
+          "width_parameter_px": 0.7490918747482099,
+          "beta": 1.2728115776590432,
+          "n_pixels": 279,
+          "n_parameters": 9,
+          "chi2": 11589.784611235655,
+          "reduced_chi2": 42.925128189761686,
+          "aic_proxy": 11607.784611235655,
+          "core_n": 48,
+          "core_chi2": 2977.51253892742,
+          "core_weighted_rms": 7.876008584788019,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            11589.784611235655,
+            11589.784611289106,
+            11589.7846112362
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 1122.338316577493,
+          "neighbor_y": 993.0834611763364,
+          "neighbor_amplitude": 28973.391864248948
+        }
+      },
+      "single_to_double_gaussian": {
+        "dx_px": 0.0013758565703483328,
+        "dy_px": 0.004437140134314177,
+        "radial_px": 0.004645556357823281,
+        "approximate_mas": 0.18582225431293123
+      },
+      "double_gaussian_to_double_moffat": {
+        "dx_px": -0.004367144008028845,
+        "dy_px": -0.03989416594015438,
+        "radial_px": 0.040132485879240475,
+        "approximate_mas": 1.605299435169619
+      },
+      "single_gaussian_to_double_moffat": {
+        "dx_px": -0.002991287437680512,
+        "dy_px": -0.0354570258058402,
+        "radial_px": 0.03558298019462174,
+        "approximate_mas": 1.4233192077848698
+      },
+      "joint_delta_aic_proxy_moffat_minus_gaussian": -29398.817300151633
+    },
+    {
+      "file": "ibnc06fcq_flc.fits",
+      "filter": "F606W",
+      "science_extension": 1,
+      "sha256": "9a01178481054c7c046421ede7f0bdc92bad38e8a5f0fc731c9bdd09dba3f708",
+      "checksum_verified": true,
+      "target_catalog_xy": [
+        1117.970954274802,
+        984.1702307462776
+      ],
+      "neighbor_catalog_xy": [
+        1122.270895868568,
+        992.659036396749
+      ],
+      "excluded_catalog_sources": [
+        "R03",
+        "R04",
+        "R05"
+      ],
+      "models": {
+        "single_gaussian": {
+          "target_x": 1117.9929649480127,
+          "target_y": 984.1403191393241,
+          "target_amplitude": 4176.374109615517,
+          "fwhm_px": 2.481295364714856,
+          "background": 79.02895114096918,
+          "parameters": [
+            79.02895114096918,
+            1.0537091231029692,
+            4176.374109615517,
+            1117.9929649480127,
+            984.1403191393241
+          ],
+          "width_parameter_px": 1.0537091231029692,
+          "beta": null,
+          "n_pixels": 77,
+          "n_parameters": 5,
+          "chi2": 3326.5198594857284,
+          "reduced_chi2": 46.20166471507956,
+          "aic_proxy": 3336.5198594857284,
+          "core_n": 49,
+          "core_chi2": 2888.8887582987145,
+          "core_weighted_rms": 7.678340539118309,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            3326.5198596035298,
+            3326.5198594857284,
+            3326.519860395446
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ]
+        },
+        "double_gaussian": {
+          "target_x": 1118.0023591612164,
+          "target_y": 984.1243950153735,
+          "target_amplitude": 3593.997320532739,
+          "fwhm_px": 2.742272265391887,
+          "background": 44.26407797450785,
+          "parameters": [
+            44.26407797450785,
+            1.164535808661271,
+            3593.997320532739,
+            1118.0023591612164,
+            984.1243950153735,
+            4934.586557256506,
+            1122.2982133291066,
+            992.6276223444045
+          ],
+          "width_parameter_px": 1.164535808661271,
+          "beta": null,
+          "n_pixels": 273,
+          "n_parameters": 8,
+          "chi2": 10816.715667338569,
+          "reduced_chi2": 40.81779497108894,
+          "aic_proxy": 10832.715667338569,
+          "core_n": 49,
+          "core_chi2": 3472.6267193615713,
+          "core_weighted_rms": 8.418428181566636,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            10816.715668356816,
+            10816.715667338569,
+            10816.71566768517
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 1122.2982133291066,
+          "neighbor_y": 992.6276223444045,
+          "neighbor_amplitude": 4934.586557256506
+        },
+        "double_moffat": {
+          "target_x": 1117.979544519611,
+          "target_y": 984.1471633388338,
+          "target_amplitude": 8177.829715052514,
+          "fwhm_px": 1.484205723419108,
+          "background": -3.297516321041854,
+          "parameters": [
+            -3.297516321041854,
+            1.013486916036722,
+            1.6146595554597594,
+            8177.829715052514,
+            1117.979544519611,
+            984.1471633388338,
+            11189.535191219084,
+            1122.297949358332,
+            992.6538607674936
+          ],
+          "width_parameter_px": 1.013486916036722,
+          "beta": 1.6146595554597594,
+          "n_pixels": 273,
+          "n_parameters": 9,
+          "chi2": 3547.28631387084,
+          "reduced_chi2": 13.43669058284409,
+          "aic_proxy": 3565.28631387084,
+          "core_n": 49,
+          "core_chi2": 944.5125757750042,
+          "core_weighted_rms": 4.390417617101032,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            3547.2863138743323,
+            3547.286313910082,
+            3547.28631387084
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 1122.297949358332,
+          "neighbor_y": 992.6538607674936,
+          "neighbor_amplitude": 11189.535191219084
+        }
+      },
+      "single_to_double_gaussian": {
+        "dx_px": 0.009394213203677282,
+        "dy_px": -0.015924123950640023,
+        "radial_px": 0.018488617182241936,
+        "approximate_mas": 0.7395446872896774
+      },
+      "double_gaussian_to_double_moffat": {
+        "dx_px": -0.022814641605464203,
+        "dy_px": 0.022768323460354623,
+        "radial_px": 0.032232040344680524,
+        "approximate_mas": 1.289281613787221
+      },
+      "single_gaussian_to_double_moffat": {
+        "dx_px": -0.013420428401786921,
+        "dy_px": 0.006844199509714599,
+        "radial_px": 0.015064891815617749,
+        "approximate_mas": 0.6025956726247099
+      },
+      "joint_delta_aic_proxy_moffat_minus_gaussian": -7267.429353467729
+    },
+    {
+      "file": "ibnc06fdq_flc.fits",
+      "filter": "F606W",
+      "science_extension": 1,
+      "sha256": "c0d5b252c82703e62b39fd5e014c137e0314763b98b66094b4a3eb1f06fdb968",
+      "checksum_verified": true,
+      "target_catalog_xy": [
+        415.1776059638322,
+        1030.596098065479
+      ],
+      "neighbor_catalog_xy": [
+        419.5832931989135,
+        1039.158516328507
+      ],
+      "excluded_catalog_sources": [
+        "R01",
+        "R03",
+        "R04",
+        "R05"
+      ],
+      "models": {
+        "single_gaussian": {
+          "target_x": 415.18998530601874,
+          "target_y": 1030.5886247633352,
+          "target_amplitude": 4888.460914700005,
+          "fwhm_px": 2.3133099926594127,
+          "background": 67.9377352862229,
+          "parameters": [
+            67.9377352862229,
+            0.9823723037948783,
+            4888.460914700005,
+            415.18998530601874,
+            1030.5886247633352
+          ],
+          "width_parameter_px": 0.9823723037948783,
+          "beta": null,
+          "n_pixels": 69,
+          "n_parameters": 5,
+          "chi2": 3300.4649973673495,
+          "reduced_chi2": 51.569765583864836,
+          "aic_proxy": 3310.4649973673495,
+          "core_n": 45,
+          "core_chi2": 3020.603111369177,
+          "core_weighted_rms": 8.192955119246152,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            3300.464997783165,
+            3300.4649973673495,
+            3300.4649976900173
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ]
+        },
+        "double_gaussian": {
+          "target_x": 415.1813630661342,
+          "target_y": 1030.5842610969894,
+          "target_amplitude": 4474.346387932626,
+          "fwhm_px": 2.454843040662384,
+          "background": 42.337128678538726,
+          "parameters": [
+            42.337128678538726,
+            1.0424758553599454,
+            4474.346387932626,
+            415.1813630661342,
+            1030.5842610969894,
+            6136.155465470985,
+            419.4718242731981,
+            1039.1127991265103
+          ],
+          "width_parameter_px": 1.0424758553599454,
+          "beta": null,
+          "n_pixels": 239,
+          "n_parameters": 8,
+          "chi2": 10745.42517535637,
+          "reduced_chi2": 46.51699210110982,
+          "aic_proxy": 10761.42517535637,
+          "core_n": 45,
+          "core_chi2": 3470.4104146609698,
+          "core_weighted_rms": 8.78181253710818,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            10745.42517724292,
+            10745.42517705429,
+            10745.42517535637
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 419.4718242731981,
+          "neighbor_y": 1039.1127991265103,
+          "neighbor_amplitude": 6136.155465470985
+        },
+        "double_moffat": {
+          "target_x": 415.1976457192318,
+          "target_y": 1030.6003887846207,
+          "target_amplitude": 9429.623693263502,
+          "fwhm_px": 1.3768106365911825,
+          "background": -0.7503264944159033,
+          "parameters": [
+            -0.7503264944159033,
+            0.9449554396197176,
+            1.6281055883869127,
+            9429.623693263502,
+            415.1976457192318,
+            1030.6003887846207,
+            13098.110856891755,
+            419.48636131265164,
+            1039.133516906538
+          ],
+          "width_parameter_px": 0.9449554396197176,
+          "beta": 1.6281055883869127,
+          "n_pixels": 239,
+          "n_parameters": 9,
+          "chi2": 3371.5978320346617,
+          "reduced_chi2": 14.659121008846355,
+          "aic_proxy": 3389.5978320346617,
+          "core_n": 45,
+          "core_chi2": 1006.636377042121,
+          "core_weighted_rms": 4.729661432661189,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            3371.597832037527,
+            3371.5978320346617,
+            3371.5978320399236
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 419.48636131265164,
+          "neighbor_y": 1039.133516906538,
+          "neighbor_amplitude": 13098.110856891755
+        }
+      },
+      "single_to_double_gaussian": {
+        "dx_px": -0.008622239884516603,
+        "dy_px": -0.004363666345852835,
+        "radial_px": 0.009663571006831663,
+        "approximate_mas": 0.3865428402732665
+      },
+      "double_gaussian_to_double_moffat": {
+        "dx_px": 0.01628265309756216,
+        "dy_px": 0.016127687631296794,
+        "radial_px": 0.022917833672235127,
+        "approximate_mas": 0.9167133468894051
+      },
+      "single_gaussian_to_double_moffat": {
+        "dx_px": 0.007660413213045558,
+        "dy_px": 0.01176402128544396,
+        "radial_px": 0.014038309278505781,
+        "approximate_mas": 0.5615323711402312
+      },
+      "joint_delta_aic_proxy_moffat_minus_gaussian": -7371.827343321707
+    },
+    {
+      "file": "ibnc06feq_flc.fits",
+      "filter": "F814W",
+      "science_extension": 1,
+      "sha256": "859a477efac370631ce8beec1e04bd7b174094b20b349a2f24b07462acb8f0c7",
+      "checksum_verified": true,
+      "target_catalog_xy": [
+        415.2191706483317,
+        1031.0610755455937
+      ],
+      "neighbor_catalog_xy": [
+        419.4057005034422,
+        1039.471741588657
+      ],
+      "excluded_catalog_sources": [
+        "R03",
+        "R04",
+        "R05",
+        "R06"
+      ],
+      "models": {
+        "single_gaussian": {
+          "target_x": 415.2019457657488,
+          "target_y": 1031.0433329560792,
+          "target_amplitude": 12687.533939721985,
+          "fwhm_px": 1.9845766855991567,
+          "background": 219.65091305612938,
+          "parameters": [
+            219.65091305612938,
+            0.8427721217113529,
+            12687.533939721985,
+            415.2019457657488,
+            1031.0433329560792
+          ],
+          "width_parameter_px": 0.8427721217113529,
+          "beta": null,
+          "n_pixels": 77,
+          "n_parameters": 5,
+          "chi2": 8754.417659076744,
+          "reduced_chi2": 121.58913415384366,
+          "aic_proxy": 8764.417659076744,
+          "core_n": 49,
+          "core_chi2": 7057.475289540768,
+          "core_weighted_rms": 12.00125443234213,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            8754.41765908785,
+            8754.417659076744,
+            8754.417659707535
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ]
+        },
+        "double_gaussian": {
+          "target_x": 415.19548925597496,
+          "target_y": 1031.0383293054003,
+          "target_amplitude": 11283.479493010234,
+          "fwhm_px": 2.1598416562309133,
+          "background": 96.03547763834548,
+          "parameters": [
+            96.03547763834548,
+            0.9172003019035481,
+            11283.479493010234,
+            415.19548925597496,
+            1031.0383293054003,
+            17786.721169598663,
+            419.51534750065673,
+            1039.5624863074086
+          ],
+          "width_parameter_px": 0.9172003019035481,
+          "beta": null,
+          "n_pixels": 271,
+          "n_parameters": 8,
+          "chi2": 37757.433384430056,
+          "reduced_chi2": 143.5643854921295,
+          "aic_proxy": 37773.433384430056,
+          "core_n": 49,
+          "core_chi2": 11313.622946800277,
+          "core_weighted_rms": 15.19507368262536,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            37757.433384430056,
+            37757.43338517818,
+            37757.43339723065
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 419.51534750065673,
+          "neighbor_y": 1039.5624863074086,
+          "neighbor_amplitude": 17786.721169598663
+        },
+        "double_moffat": {
+          "target_x": 415.213132200795,
+          "target_y": 1031.018539434446,
+          "target_amplitude": 20219.818287281236,
+          "fwhm_px": 1.2867315902653886,
+          "background": -36.73847402217977,
+          "parameters": [
+            -36.73847402217977,
+            0.8146278627155549,
+            1.4299753509901463,
+            20219.818287281236,
+            415.213132200795,
+            1031.018539434446,
+            31724.429098859,
+            419.526003297823,
+            1039.5491338986967
+          ],
+          "width_parameter_px": 0.8146278627155549,
+          "beta": 1.4299753509901463,
+          "n_pixels": 271,
+          "n_parameters": 9,
+          "chi2": 12649.506545369306,
+          "reduced_chi2": 48.280559333470634,
+          "aic_proxy": 12667.506545369306,
+          "core_n": 49,
+          "core_chi2": 4615.295108823439,
+          "core_weighted_rms": 9.705137613575477,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            12649.506545369306,
+            12649.506545397955,
+            12649.5065453731
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 419.526003297823,
+          "neighbor_y": 1039.5491338986967,
+          "neighbor_amplitude": 31724.429098859
+        }
+      },
+      "single_to_double_gaussian": {
+        "dx_px": -0.006456509773840935,
+        "dy_px": -0.005003650678872873,
+        "radial_px": 0.008168417140174007,
+        "approximate_mas": 0.3267366856069603
+      },
+      "double_gaussian_to_double_moffat": {
+        "dx_px": 0.017642944820011053,
+        "dy_px": -0.019789870954355138,
+        "radial_px": 0.026512496946006124,
+        "approximate_mas": 1.060499877840245
+      },
+      "single_gaussian_to_double_moffat": {
+        "dx_px": 0.011186435046170118,
+        "dy_px": -0.02479352163322801,
+        "radial_px": 0.027200276543070813,
+        "approximate_mas": 1.0880110617228325
+      },
+      "joint_delta_aic_proxy_moffat_minus_gaussian": -25105.92683906075
+    },
+    {
+      "file": "ibnc06ffq_flc.fits",
+      "filter": "F814W",
+      "science_extension": 1,
+      "sha256": "c7cc69515684b0f3079e7333c1125a298c607e87992284371cceb249544b03db",
+      "checksum_verified": true,
+      "target_catalog_xy": [
+        767.1643776637467,
+        403.6517444014736
+      ],
+      "neighbor_catalog_xy": [
+        771.5567186473214,
+        412.1789016607748
+      ],
+      "excluded_catalog_sources": [
+        "R03",
+        "R04",
+        "R05",
+        "R06"
+      ],
+      "models": {
+        "single_gaussian": {
+          "target_x": 767.1526467589385,
+          "target_y": 403.67938868910136,
+          "target_amplitude": 9856.36981896972,
+          "fwhm_px": 2.029095547294757,
+          "background": 143.7943324193925,
+          "parameters": [
+            143.7943324193925,
+            0.8616775415923931,
+            9856.36981896972,
+            767.1526467589385,
+            403.67938868910136
+          ],
+          "width_parameter_px": 0.8616775415923931,
+          "beta": null,
+          "n_pixels": 75,
+          "n_parameters": 5,
+          "chi2": 6809.582986718182,
+          "reduced_chi2": 97.27975695311689,
+          "aic_proxy": 6819.582986718182,
+          "core_n": 48,
+          "core_chi2": 5497.636440257866,
+          "core_weighted_rms": 10.702060199109898,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            6809.582986718182,
+            6809.582987536182,
+            6809.582987392797
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ]
+        },
+        "double_gaussian": {
+          "target_x": 767.1502523350333,
+          "target_y": 403.6808978064231,
+          "target_amplitude": 8937.309883522126,
+          "fwhm_px": 2.173465218647398,
+          "background": 70.01327032550762,
+          "parameters": [
+            70.01327032550762,
+            0.9229856961825006,
+            8937.309883522126,
+            767.1502523350333,
+            403.6808978064231,
+            14270.841134283166,
+            771.4582193819043,
+            412.1399152949629
+          ],
+          "width_parameter_px": 0.9229856961825006,
+          "beta": null,
+          "n_pixels": 274,
+          "n_parameters": 8,
+          "chi2": 28415.801563326117,
+          "reduced_chi2": 106.82632166663953,
+          "aic_proxy": 28431.801563326117,
+          "core_n": 48,
+          "core_chi2": 8111.365573149209,
+          "core_weighted_rms": 12.999491635211811,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            28415.80156441912,
+            28415.801563326117,
+            28415.801572695782
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 771.4582193819043,
+          "neighbor_y": 412.1399152949629,
+          "neighbor_amplitude": 14270.841134283166
+        },
+        "double_moffat": {
+          "target_x": 767.1587580640909,
+          "target_y": 403.65403276150647,
+          "target_amplitude": 15253.267434929134,
+          "fwhm_px": 1.3554333264722778,
+          "background": -20.05142423665385,
+          "parameters": [
+            -20.05142423665385,
+            0.891171037972038,
+            1.5188403960234123,
+            15253.267434929134,
+            767.1587580640909,
+            403.65403276150647,
+            23989.190825228237,
+            771.465477263957,
+            412.157224093562
+          ],
+          "width_parameter_px": 0.891171037972038,
+          "beta": 1.5188403960234123,
+          "n_pixels": 274,
+          "n_parameters": 9,
+          "chi2": 9642.935459687218,
+          "reduced_chi2": 36.3884356969329,
+          "aic_proxy": 9660.935459687218,
+          "core_n": 48,
+          "core_chi2": 2637.9302286807156,
+          "core_weighted_rms": 7.413290751358776,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            9642.935459758408,
+            9642.935459687218,
+            9642.935459715365
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 771.465477263957,
+          "neighbor_y": 412.157224093562,
+          "neighbor_amplitude": 23989.190825228237
+        }
+      },
+      "single_to_double_gaussian": {
+        "dx_px": -0.0023944239052298144,
+        "dy_px": 0.0015091173217456344,
+        "radial_px": 0.0028303181674025116,
+        "approximate_mas": 0.11321272669610047
+      },
+      "double_gaussian_to_double_moffat": {
+        "dx_px": 0.00850572905756053,
+        "dy_px": -0.026865044916632996,
+        "radial_px": 0.028179390787831767,
+        "approximate_mas": 1.1271756315132706
+      },
+      "single_gaussian_to_double_moffat": {
+        "dx_px": 0.006111305152330715,
+        "dy_px": -0.025355927594887362,
+        "radial_px": 0.026082007492945675,
+        "approximate_mas": 1.043280299717827
+      },
+      "joint_delta_aic_proxy_moffat_minus_gaussian": -18770.8661036389
+    },
+    {
+      "file": "ibnc06fgq_flc.fits",
+      "filter": "F606W",
+      "science_extension": 1,
+      "sha256": "9c36eff7552a4043d83af7a610a56c04d8c6969898d56e82851ec528be4e5845",
+      "checksum_verified": true,
+      "target_catalog_xy": [
+        767.0746949252095,
+        403.2537638930135
+      ],
+      "neighbor_catalog_xy": [
+        771.4234788081654,
+        411.70804769533083
+      ],
+      "excluded_catalog_sources": [
+        "R01",
+        "R03",
+        "R04",
+        "R05"
+      ],
+      "models": {
+        "single_gaussian": {
+          "target_x": 767.0655903743174,
+          "target_y": 403.21536533252913,
+          "target_amplitude": 4081.8970267692343,
+          "fwhm_px": 2.2928053763573533,
+          "background": 48.4276986985272,
+          "parameters": [
+            48.4276986985272,
+            0.9736647949789381,
+            4081.8970267692343,
+            767.0655903743174,
+            403.21536533252913
+          ],
+          "width_parameter_px": 0.9736647949789381,
+          "beta": null,
+          "n_pixels": 63,
+          "n_parameters": 5,
+          "chi2": 2124.9773018551487,
+          "reduced_chi2": 36.637539687157734,
+          "aic_proxy": 2134.9773018551487,
+          "core_n": 42,
+          "core_chi2": 1917.6483751243986,
+          "core_weighted_rms": 6.757092173843644,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            2124.9773018551487,
+            2124.977302091277,
+            2124.977301907771
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ]
+        },
+        "double_gaussian": {
+          "target_x": 767.0627567671448,
+          "target_y": 403.21203976405934,
+          "target_amplitude": 3976.5253523428355,
+          "fwhm_px": 2.3423650169698824,
+          "background": 35.143603799997976,
+          "parameters": [
+            35.143603799997976,
+            0.9947108365722684,
+            3976.5253523428355,
+            767.0627567671448,
+            403.21203976405934,
+            5459.180443981523,
+            771.3842793871465,
+            411.7034272552622
+          ],
+          "width_parameter_px": 0.9947108365722684,
+          "beta": null,
+          "n_pixels": 224,
+          "n_parameters": 8,
+          "chi2": 7064.684256964346,
+          "reduced_chi2": 32.70687156002012,
+          "aic_proxy": 7080.684256964346,
+          "core_n": 42,
+          "core_chi2": 2131.7192173583135,
+          "core_weighted_rms": 7.124269749308501,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            7064.684256964346,
+            7064.684257782137,
+            7064.6842589989055
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 771.3842793871465,
+          "neighbor_y": 411.7034272552622,
+          "neighbor_amplitude": 5459.180443981523
+        },
+        "double_moffat": {
+          "target_x": 767.0758717812805,
+          "target_y": 403.2340164685177,
+          "target_amplitude": 7365.456635890111,
+          "fwhm_px": 1.427366055761158,
+          "background": 4.348156149146904,
+          "parameters": [
+            4.348156149146904,
+            1.0260264758711704,
+            1.7564607741209135,
+            7365.456635890111,
+            767.0758717812805,
+            403.2340164685177,
+            10300.565582172208,
+            771.3960784481154,
+            411.69556181748976
+          ],
+          "width_parameter_px": 1.0260264758711704,
+          "beta": 1.7564607741209135,
+          "n_pixels": 224,
+          "n_parameters": 9,
+          "chi2": 1989.0139104251243,
+          "reduced_chi2": 9.251227490349416,
+          "aic_proxy": 2007.0139104251243,
+          "core_n": 42,
+          "core_chi2": 500.5662044118505,
+          "core_weighted_rms": 3.4522808347796556,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            1989.0139104356817,
+            1989.0139104340196,
+            1989.0139104251243
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 771.3960784481154,
+          "neighbor_y": 411.69556181748976,
+          "neighbor_amplitude": 10300.565582172208
+        }
+      },
+      "single_to_double_gaussian": {
+        "dx_px": -0.0028336071725334477,
+        "dy_px": -0.0033255684697905963,
+        "radial_px": 0.004369065718834906,
+        "approximate_mas": 0.17476262875339624
+      },
+      "double_gaussian_to_double_moffat": {
+        "dx_px": 0.013115014135678393,
+        "dy_px": 0.021976704458381846,
+        "radial_px": 0.025592560142160544,
+        "approximate_mas": 1.0237024056864217
+      },
+      "single_gaussian_to_double_moffat": {
+        "dx_px": 0.010281406963144946,
+        "dy_px": 0.01865113598859125,
+        "radial_px": 0.021297234628156046,
+        "approximate_mas": 0.8518893851262419
+      },
+      "joint_delta_aic_proxy_moffat_minus_gaussian": -5073.670346539222
+    },
+    {
+      "file": "ibnc06fkq_flc.fits",
+      "filter": "F814W",
+      "science_extension": 1,
+      "sha256": "1d3eea47e893e10869b8c35293c9cb9d2f01a980acbde1ee30693f3921ae61f0",
+      "checksum_verified": true,
+      "target_catalog_xy": [
+        767.0700121119937,
+        403.58656879799116
+      ],
+      "neighbor_catalog_xy": [
+        771.4291459146339,
+        412.1261343262904
+      ],
+      "excluded_catalog_sources": [
+        "R03",
+        "R04",
+        "R05",
+        "R06"
+      ],
+      "models": {
+        "single_gaussian": {
+          "target_x": 767.0597156448877,
+          "target_y": 403.62407260534695,
+          "target_amplitude": 19722.223980293016,
+          "fwhm_px": 2.0290828109413663,
+          "background": 314.44227029151386,
+          "parameters": [
+            314.44227029151386,
+            0.8616721329610978,
+            19722.223980293016,
+            767.0597156448877,
+            403.62407260534695
+          ],
+          "width_parameter_px": 0.8616721329610978,
+          "beta": null,
+          "n_pixels": 76,
+          "n_parameters": 5,
+          "chi2": 13041.734749617717,
+          "reduced_chi2": 183.6864049241932,
+          "aic_proxy": 13051.734749617717,
+          "core_n": 48,
+          "core_chi2": 10584.75753551005,
+          "core_weighted_rms": 14.84977380264739,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            13041.734750467054,
+            13041.734749887386,
+            13041.734749617717
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ]
+        },
+        "double_gaussian": {
+          "target_x": 767.0563465904937,
+          "target_y": 403.6236564208728,
+          "target_amplitude": 17430.087973814516,
+          "fwhm_px": 2.2079813604544465,
+          "background": 139.84502670717845,
+          "parameters": [
+            139.84502670717845,
+            0.93764335203178,
+            17430.087973814516,
+            767.0563465904937,
+            403.6236564208728,
+            27708.475286361754,
+            771.35309720445,
+            412.1013694581579
+          ],
+          "width_parameter_px": 0.93764335203178,
+          "beta": null,
+          "n_pixels": 273,
+          "n_parameters": 8,
+          "chi2": 56858.01218979878,
+          "reduced_chi2": 214.55853656527842,
+          "aic_proxy": 56874.01218979878,
+          "core_n": 48,
+          "core_chi2": 16627.592766164467,
+          "core_weighted_rms": 18.612044020698704,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            56858.01219322787,
+            56858.01218979878,
+            56858.01219284577
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 771.35309720445,
+          "neighbor_y": 412.1013694581579,
+          "neighbor_amplitude": 27708.475286361754
+        },
+        "double_moffat": {
+          "target_x": 767.054130027732,
+          "target_y": 403.6023355556885,
+          "target_amplitude": 30689.957972539487,
+          "fwhm_px": 1.3584900408706064,
+          "background": -47.207383586640056,
+          "parameters": [
+            -47.207383586640056,
+            0.8848471498094828,
+            1.4961844105833546,
+            30689.957972539487,
+            767.054130027732,
+            403.6023355556885,
+            47382.404920654415,
+            771.3625027188739,
+            412.1086010220279
+          ],
+          "width_parameter_px": 0.8848471498094828,
+          "beta": 1.4961844105833546,
+          "n_pixels": 273,
+          "n_parameters": 9,
+          "chi2": 18518.506017538304,
+          "reduced_chi2": 70.14585612703902,
+          "aic_proxy": 18536.506017538304,
+          "core_n": 48,
+          "core_chi2": 5305.540804688964,
+          "core_weighted_rms": 10.513424755886485,
+          "active_bounds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "start_costs": [
+            18518.506017573774,
+            18518.50601798018,
+            18518.506017538304
+          ],
+          "start_converged": [
+            true,
+            true,
+            true
+          ],
+          "neighbor_x": 771.3625027188739,
+          "neighbor_y": 412.1086010220279,
+          "neighbor_amplitude": 47382.404920654415
+        }
+      },
+      "single_to_double_gaussian": {
+        "dx_px": -0.0033690543939428608,
+        "dy_px": -0.00041618447414748516,
+        "radial_px": 0.003394663020959093,
+        "approximate_mas": 0.13578652083836373
+      },
+      "double_gaussian_to_double_moffat": {
+        "dx_px": -0.002216562761759633,
+        "dy_px": -0.021320865184293325,
+        "radial_px": 0.02143577483282633,
+        "approximate_mas": 0.8574309933130532
+      },
+      "single_gaussian_to_double_moffat": {
+        "dx_px": -0.005585617155702494,
+        "dy_px": -0.02173704965844081,
+        "radial_px": 0.022443227193601187,
+        "approximate_mas": 0.8977290877440475
+      },
+      "joint_delta_aic_proxy_moffat_minus_gaussian": -38337.50617226047
+    }
+  ],
+  "limitations": [
+    "All exposures from one epoch; no astrometric microlensing measurement.",
+    "Detector coordinates only; 40 mas/pixel is an approximate scale, not a distortion correction.",
+    "T00 is a provisional WCS candidate; N01 is a cataloged neighbor.",
+    "Circular pixel-integrated analytic profiles, shared shape within each pair; not calibrated HST ePSFs.",
+    "Single fit uses target-only region; double fits use joint region. Centroid differences include fit-region/background/model effects; not isolated neighbor bias.",
+    "Joint AIC proxy compares only double models on identical masks, assuming independent Gaussian ERR values; not calibrated model probabilities.",
+    "Other detected source cores masked, but undetected stars and wings may remain.",
+    "DQ must equal zero; no precision uncertainty or physical mass inferred."
+  ]
+}
