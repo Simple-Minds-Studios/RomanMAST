@@ -64,3 +64,7 @@ See [Rights and Attribution](RIGHTS_AND_ATTRIBUTION.md) for licensing scope and 
 ## Attribution
 
 Project concept originated by Bart Salazar, with development contributions from Brad Devowe. Published through Simple Minds Studios. Existing authorship and license notices remain applicable.
+
+## Studio website
+
+[Simple Minds Studios](https://simplemindsstudios.com/)
